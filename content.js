@@ -14,9 +14,9 @@ window.TOPICS = [
    {t:'A pelican has a big pouch under its bill. It scoops up fish and water with it.',q:'What does a pelican scoop up?',a:['Fish and water','Rocks','Leaves'],img:'pelican'},
    {t:'Cockatoos can live for a very long time. Some live as long as people do!',q:'How long can cockatoos live?',a:['As long as people','One week','One day'],img:'cockatoo'}]},
  {id:'fishing',name:'Fishing',color:'#1d5f8f',cover:'barramundi',
-  words:[['fish','rod','boat','crab','worm','hook'],['shark','prawn','reel','snapper','flathead','barramundi']],
+  words:[['fish','rod','boat','crab','worm','hook'],['shark','prawn','jetty','snapper','flathead','barramundi']],
   sent:[['{N} has a rod.','rod'],['The fish is big.','fish'],['Put a worm on the hook.','worm'],['The boat is on the river.','boat'],
-        ['The crab has big claws.','crab'],['I can see a shark!','shark'],['We caught a barramundi.','barramundi'],['Wind in the reel.','reel']],
+        ['The crab has big claws.','crab'],['I can see a shark!','shark'],['We caught a barramundi.','barramundi'],['We fish off the jetty.','jetty']],
   facts:[
    {t:'A barramundi starts life as a boy fish. When it gets big, it turns into a girl fish!',q:'What does a big barramundi turn into?',a:['A girl fish','A bird','A crab'],img:'barramundi'},
    {t:'Sharks have no bones. Their body is held up by stuff like the soft part of your ears.',q:'Do sharks have bones?',a:['No','Yes, lots','Only in the tail'],img:'shark'},
@@ -36,9 +36,9 @@ window.TOPICS = [
    {t:'Pilots say Alpha, Bravo, Charlie on the radio. It makes letters easy to hear.',q:'What do pilots say for the letter A?',a:['Alpha','Apple','Ant'],img:'pilot'},
    {t:'The RAAF is the Royal Australian Air Force. It began in 1921.',q:'What is the RAAF?',a:['The Royal Australian Air Force','A type of bird','A boat'],img:'x_f35'}]},
  {id:'army',name:'Army & Navy',color:'#5a6b2c',cover:'tank',
-  words:[['tank','ship','tent','map','flag','boots'],['soldier','helmet','medal','submarine','compass','sailor']],
+  words:[['tank','ship','tent','map','flag','boots'],['soldier','helmet','medal','submarine','compass','anchor']],
   sent:[['The tank is big.','tank'],['The ship is on the sea.','ship'],['{N} has a map.','map'],['Put on the helmet.','helmet'],
-        ['The soldier gets a medal.','medal'],['The submarine goes under the water.','submarine'],['The flag is up.','flag'],['The sailor is on the ship.','sailor']],
+        ['The soldier gets a medal.','medal'],['The submarine goes under the water.','submarine'],['The flag is up.','flag'],['Drop the anchor.','anchor']],
   facts:[
    {t:'ANZAC stands for Australian and New Zealand Army Corps.',q:'What does the A in ANZAC stand for?',a:['Australian','Apple','Army cat'],img:'s_anzac'},
    {t:'Anzac Day is on the 25th of April. On that day we remember people who served.',q:'When is Anzac Day?',a:['25 April','Christmas Day','Every Monday'],img:'s_anzac'},
@@ -83,7 +83,7 @@ window.TOPICS = [
 
 /* Funny and amazing true stories. Each page is one or two short sentences. */
 window.STORIES = [
- {id:'emuwar',title:'The Great Emu War',img:'s_emuwar',pages:[
+ {id:'emuwar',title:'The Great Emu War',img:'emu',pages:[
   'In 1932, farmers in Western Australia had a big problem.','About 20,000 emus came and ate all their wheat.',
   'So the army was sent in to help, with big machine guns.','But the emus were too fast. They ran off and split up.',
   'After about a month, the army gave up and went home.','People still say the emus won the Emu War!'],
@@ -140,9 +140,9 @@ window.IDEAS = ['Sharks','Submarines','Snakes','Space','Motorbikes','Spiders','V
 
 /* Backup pictures, used only when a photo is missing. */
 window.EMOJI = {bird:'🐦',owl:'🦉',duck:'🦆',emu:'🐦',egg:'🥚',nest:'🪺',kookaburra:'🐦',magpie:'🐦‍⬛',galah:'🦜',cockatoo:'🦜',pelican:'🐦',eagle:'🦅',
- fish:'🐟',rod:'🎣',boat:'🚤',crab:'🦀',worm:'🪱',hook:'🪝',shark:'🦈',prawn:'🦐',reel:'🎣',snapper:'🐠',flathead:'🐟',barramundi:'🐟',
+ fish:'🐟',rod:'🎣',boat:'🚤',crab:'🦀',worm:'🪱',hook:'🪝',shark:'🦈',prawn:'🦐',jetty:'🌊',snapper:'🐠',flathead:'🐟',barramundi:'🐟',
  jet:'🛩️',plane:'✈️',pilot:'🧑‍✈️',wing:'🪽',cloud:'☁️',sky:'🌤️',helicopter:'🚁',rocket:'🚀',parachute:'🪂',runway:'🛬',spitfire:'🛩️',cockpit:'🧑‍✈️',
- tank:'🪖',ship:'🚢',tent:'⛺',map:'🗺️',flag:'🇦🇺',boots:'🥾',soldier:'🪖',helmet:'🪖',medal:'🎖️',submarine:'⚓',compass:'🧭',sailor:'⚓',
+ tank:'🪖',ship:'🚢',tent:'⛺',map:'🗺️',flag:'🇦🇺',boots:'🥾',soldier:'🪖',helmet:'🪖',medal:'🎖️',submarine:'⚓',compass:'🧭',anchor:'⚓',
  car:'🚗',bus:'🚌',van:'🚐',taxi:'🚕',road:'🛣️',bike:'🚲',police:'🚓',motorbike:'🏍️',ambulance:'🚑',truck:'🚚',traffic:'🚦',engine:'⚙️',
  cow:'🐄',pig:'🐖',goat:'🐐',hen:'🐔',sheep:'🐑',hay:'🌾',tractor:'🚜',horse:'🐎',wheat:'🌾',harvester:'🚜',farmer:'🧑‍🌾',kelpie:'🐕',
  dog:'🐕',can:'🥫',axe:'🪓',rope:'🪢',fire:'🔥',torch:'🔦',battery:'🔋',toolbox:'🧰',robot:'🤖',radio:'📻',shelter:'🏕️',bunker:'🏚️',

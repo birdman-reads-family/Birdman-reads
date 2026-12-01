@@ -151,7 +151,7 @@ function home(){shush();stopListen();L=null;modal.innerHTML='';header();const d=
  <button class="go" id="cont">${thumb(nl<2?nt.words[nl][0]:nt.cover)}<div>▶ Next mission<small>${esc(nt.name)} · ${LEVELS[nl]}</small></div></button>
  ${seen>=6?`<button class="go" id="mix" style="background:#1d5f8f">${thumb('x_f35')}<div>🔀 Daily mix<small>${due?`${due} word${due>1?'s':''} to practise again`:'A bit of everything'}</small></div></button>`:''}
  <button class="go" id="goBase" style="background:#7a4f12">${thumb('x_warship')}<div>🏗️ My base<small>${Object.keys(S.own).length} built · spend your coins</small></div></button>
- <button class="go" id="goStories" style="background:#6b3a2e">${thumb('s_emuwar')}<div>📖 Funny true stories<small>${storiesOpen?`${Object.keys(S.stories).length} of ${STORIES.length} read`:`Opens after ${3-passed()} more mission${3-passed()===1?'':'s'}`}</small></div></button>
+ <button class="go" id="goStories" style="background:#6b3a2e">${thumb('emu')}<div>📖 Funny true stories<small>${storiesOpen?`${Object.keys(S.stories).length} of ${STORIES.length} read`:`Opens after ${3-passed()} more mission${3-passed()===1?'':'s'}`}</small></div></button>
  <button class="go" id="goPuz" style="background:#3a6fb0">${thumb('compass')}<div>🧩 Puzzles<small>Unscramble, missing letter, memory</small></div></button>
  <button class="go" id="goFacts" style="background:#2f7d6d">${thumb('kookaburra')}<div>💡 My facts to share<small>${S.facts.length} fact${S.facts.length===1?'':'s'} learned</small></div></button>
  <button class="go" id="goReq" style="background:#8a6a1f">${thumb('x_cessna')}<div>🙋 I want to learn about…<small>Ask for a new topic</small></div></button>
